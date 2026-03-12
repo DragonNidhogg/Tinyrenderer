@@ -1,0 +1,16 @@
+# 忽略 Visual Studio 产生的巨型缓存文件夹
+.vs/
+# 忽略编译产生的中间文件和可执行文件
+Debug/
+Release/
+x64/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.ipch
+*.log
+*.tlog
+# 忽略渲染导出的图片（如果你不想上传结果图的话）
+*.tga
+*.png

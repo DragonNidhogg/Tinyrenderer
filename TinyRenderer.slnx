@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TinyRenderer/TinyRenderer.vcxproj" Id="9b9c29bd-11f1-48b5-9588-a30050276f3f" />
+</Solution>
